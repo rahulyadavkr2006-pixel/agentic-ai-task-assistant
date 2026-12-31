@@ -5,3 +5,4 @@ langchain-community
 streamlit
 duckduckgo-search
 python-dotenv
+langchain-tavily
